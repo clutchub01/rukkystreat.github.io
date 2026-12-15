@@ -126,20 +126,6 @@ const MENU_ITEMS = [
       "Larger bottle of our signature chilled homemade Zobo for extra refreshment.",
     highlights: ["Big bottle", "Purely Natural", "Energy Boosting"]
   },
-  {
-    id: "milk-cake",
-    name: "Milk Cake",
-    category: "treats",
-    categoryLabel: "Sweet Treat",
-    size: "1 Portion",
-    price: 4000,
-    image: "images/milk_cake.jpg",
-    placeholderType: "cake",
-    alt: "Slice of Milk Cake",
-    description:
-      "Rich, tender, milky cake baked fresh and crafted for pure indulgence.",
-    highlights: ["Made Fresh Everyday", "Made with Love"]
-  }
 ];
 
 /**
@@ -167,10 +153,10 @@ const BUNDLES = [
   {
     id: "bundle-share-pack",
     name: "Sip & Bite Share Pack",
-    tag: "Milk Cake + Big Zobo",
-    description: "1 Slice Milk Cake (₦4,000) + Big Bottle Homemade Zobo (₦1,000).",
+    tag: "Puff Puff + Big Zobo",
+    description: "10 Pieces Glazed Puff Puff (₦2,500) + Big Bottle Homemade Zobo (₦1,000).",
     price: 3500,
-    image: "images/bundle_share.jpg",
+    image: "images/bundle_zobo.jpg",
     fallback: "images/berry_drink.jpg"
   }
 ];
