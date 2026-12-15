@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rukkys Treats | Freshness in Every Bite &amp; Sip — Malali, Kaduna</title>
+  <meta
+    name="description"
+    content="Rukkys Treats in Malali, Kaduna. Freshly made glazed puff puff, homemade Zobo, and natural fruit drinks — pomegranate, mixed berry, lemon, and orange."
+  />
+
+  <!-- Google Fonts: Fredoka (expressive display), Poppins (clean body), Pacifico (brand script) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Temporary Business Status Banner (Controlled via script.js) -->
+  <div id="status-banner" class="status-banner" role="status" aria-live="polite">
+    <div class="container status-banner__inner">
+      <span class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        Orders Temporarily Paused
+      </span>
+      <p id="status-banner-text">
+        We are currently taking a short pause on new orders. Explore our menu and flavours — we’ll announce when we’re back!
+      </p>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Rukkys Treats Home">
+        <img src="images/logo.png" alt="Rukkys Treats" class="brand-logo__img"
+     onerror="this.hidden=true;this.nextElementSibling.hidden=false" />
+        <span class="brand-logo__fallback" hidden>
+          <span class="brand-logo__name">Rukkys Treats</span>
+          <span class="brand-logo__sub">Malali, Kaduna</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#menu">Menu</a>
+        <a href="#bundles">Bundles</a>
+        <a href="#flavours">Flavours</a>
+        <a href="#how-to-order">How to Order</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="bag-trigger"
+          id="open-bag-btn"
+          aria-label="Open order bag"
+          aria-controls="order-drawer"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7Z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="bag-trigger__label">Order</span>
+          <span class="bag-count" id="header-bag-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-controls="mobile-nav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <a href="#menu" class="mobile-nav__link">Menu</a>
+      <a href="#bundles" class="mobile-nav__link">Bundles</a>
+      <a href="#flavours" class="mobile-nav__link">Flavours</a>
+      <a href="#story" class="mobile-nav__link">Our Story</a>
+      <a href="#how-to-order" class="mobile-nav__link">How to Order</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- B. Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <span class="hero-blob hero-blob--1"></span>
+        <span class="hero-blob hero-blob--2"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          
+          <h1 class="hero-title">
+            <span class="hero-title__line">GOOD MOOD.</span>
+            <span class="hero-title__line hero-title__line--accent">GREAT BITES.</span>
+            <span class="hero-title__line">BETTER SIPS.</span>
+          </h1>
+
+          <p class="hero-lead">
+            From beautifully glazed puff puff to refreshing homemade drinks, there’s always something delicious waiting at Rukkys Treats.
+          </p>
+
+          <p class="hero-script">Freshness in every bite &amp; sip.</p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn--primary">Explore Menu</a>
+            <a href="#flavours" class="btn btn--ghost">Explore Flavours</a>
+          </div>
+
+          <div class="hero-badges">
+            <span>100% Fresh Ingredients</span>
+            <span>•</span>
+            <span>Chilled &amp; Refreshing</span>
+            <span>•</span>
+            <span>Made with Love</span>
+          </div>
+        </div>
+
+        <!-- Layered Studio Bottle Collage (Inspired by reference depth & bold bottle framing) -->
+        <div class="hero-stage" data-reveal>
+          <div class="hero-sticker hero-sticker--top" aria-hidden="true">
+            <span>35CL</span>
+            <small>CHILLED</small>
+          </div>
+
+          <div class="hero-bottle-back" aria-hidden="true">
+            <img
+              src="images/berry_drink.jpg"
+              alt=""
+              loading="eager"
+            />
+          </div>
+
+          <div class="hero-bottle-main">
+            <img
+              src="images/Pomegranate_drink.jpg"
+              alt="Rukkys Treats Pomegranate Fruit Drink bottle surrounded by fresh pomegranate seeds"
+              loading="eager"
+            />
+          </div>
+
+          <div class="hero-floating-card">
+            <span class="hero-floating-card__tag">Signature Pair</span>
+            <strong>Pomegranate + Zobo</strong>
+            <p>Freshly made, perfectly enjoyed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kinetic Brand Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>FRESHNESS IN EVERY BITE &amp; SIP</span>
+        <span>★</span>
+        <span>GLAZED PUFF PUFF</span>
+        <span>★</span>
+        <span>HOMEMADE ZOBO</span>
+        <span>★</span>
+        <span>POMEGRANATE • MIXED BERRY • LEMON • ORANGE</span>
+        <span>★</span>
+        <span>FRESHNESS IN EVERY BITE &amp; SIP</span>
+        <span>★</span>
+        <span>GLAZED PUFF PUFF</span>
+        <span>★</span>
+        <span>HOMEMADE ZOBO</span>
+        <span>★</span>
+        <span>POMEGRANATE • MIXED BERRY • LEMON • ORANGE</span>
+        <span>★</span>
+      </div>
+    </div>
+
+    <!-- C. Product Showcase -->
+    <section class="section section--cream" id="menu">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">THE FULL LINEUP</span>
+          <h2 class="section-title">CRAVE-WORTHY BITES &amp; CHILLED SIPS</h2>
+          <p class="section-subtitle">
+            Browse our homemade drinks, glazed puff puff, and sweet treats. Tap any item for full details or add it to your order bag.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter menu by category" data-reveal>
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
+            All Treats &amp; Drinks
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="drinks">
+            Fruit Drinks &amp; Zobo
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="treats">
+            Puff Puff &amp; Cakes
+          </button>
+        </div>
+
+        <!-- Dynamic Product Grid -->
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- D. Signature Campaign Feature -->
+    <section class="section section--burgundy signature-section">
+      <div class="container signature-grid">
+        <div class="signature-visual" data-reveal>
+          <div class="signature-poster">
+            <span class="signature-poster__badge">HOUSE FAVOURITE</span>
+            <!-- Art-directed SVG + Graphic Showcase for Glazed Puff Puff -->
+            <div class="puff-artwork" role="img" aria-label="Illustrated showcase of golden glazed puff puff drizzled with sweet glaze">
+              <img src="images/puff_puff_hero.jpg" alt="Golden glazed puff puff by Rukkys Treats" onerror="this.remove()" />
+              <svg viewBox="0 0 420 340" width="100%" height="100%" fill="none">
+                <circle cx="210" cy="170" r="145" fill="#D2406B" opacity="0.22" />
+                <circle cx="210" cy="170" r="112" fill="#D9A441" opacity="0.18" />
+                <!-- Golden Puff Puff Spheres -->
+                <circle cx="155" cy="195" r="56" fill="#D9A441" />
+                <circle cx="140" cy="178" r="16" fill="#F2C76E" opacity="0.65" />
+                <circle cx="265" cy="195" r="56" fill="#C9912E" />
+                <circle cx="250" cy="178" r="16" fill="#F2C76E" opacity="0.55" />
+                <circle cx="210" cy="135" r="60" fill="#E3AE49" />
+                <circle cx="192" cy="116" r="18" fill="#FCE2A6" opacity="0.7" />
+                <!-- Sweet Cream Glaze Drizzle -->
+                <path
+                  d="M158 118c18-10 34 14 52 4s32-16 48-2c-6 18-18 14-30 24s-16 26-34 18-24-22-36-44Z"
+                  fill="#FBF4E6"
+                />
+                <path
+                  d="M112 182c24-12 42 18 68 6s42-18 66-4 38 18 58 6c-8 20-26 16-44 26s-26 24-52 16-36-24-58-16-28 8-38-34Z"
+                  fill="#FBF4E6"
+                />
+              </svg>
+            </div>
+            <div class="signature-poster__caption">
+              <span>GLAZED PUFF PUFF</span>
+              <strong>From ₦1,500</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="signature-copy" data-reveal>
+          <span class="eyebrow eyebrow--gold">THE SIGNATURE EXPERIENCE</span>
+          <h2 class="signature-title">GOLDEN. PILLOWY. GENEROUSLY GLAZED.</h2>
+          <p class="signature-text">
+            Soft, warm, golden puff puff finished with our signature sweet glaze. Available in 6-piece packs for a quick treat or 10-piece packs made for sharing.
+          </p>
+
+          <div class="signature-specs">
+            <div class="spec-box">
+              <span class="spec-box__label">6 Pieces Pack</span>
+              <strong class="spec-box__price">₦1,500</strong>
+            </div>
+            <div class="spec-box">
+              <span class="spec-box__label">10 Pieces Pack</span>
+              <strong class="spec-box__price">₦2,500</strong>
+            </div>
+          </div>
+
+          <div class="signature-actions">
+            <button type="button" class="btn btn--gold" data-quick-add="puff-6">
+              Add 6 Pieces — ₦1,500
+            </button>
+            <button type="button" class="btn btn--outline-light" data-quick-add="puff-10">
+              Add 10 Pieces — ₦2,500
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Bundles & Combinations ("Sip & Bite") -->
+    <section class="section section--pink" id="bundles">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">SIP &amp; BITE PAIRINGS</span>
+          <h2 class="section-title">BUILT FOR THE ULTIMATE COMBO</h2>
+          <p class="section-subtitle">
+            Pair freshly glazed puff puff with a chilled bottle of Zobo or natural fruit drink at standard menu pricing.
+          </p>
+        </div>
+
+        <div class="bundles-grid" id="bundles-grid"></div>
+      </div>
+    </section>
+
+    <!-- F. Interactive Flavour Exploration -->
+    <section class="section section--cream flavour-section" id="flavours">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">CHILLED 35CL BOTTLES</span>
+          <h2 class="section-title">SAME GREAT TASTE, DIFFERENT FLAVOURS</h2>
+          <p class="section-subtitle">
+            Select a flavour below to explore its profile and add a chilled bottle to your order.
+          </p>
+        </div>
+
+        <div class="flavour-selector" role="tablist" aria-label="Choose a drink flavour" data-reveal>
+          <button type="button" class="flavour-pill is-active" data-flavour="pomegranate" role="tab" aria-selected="true">
+            Pomegranate
+          </button>
+          <button type="button" class="flavour-pill" data-flavour="berry" role="tab" aria-selected="false">
+            Mixed Berry
+          </button>
+          <button type="button" class="flavour-pill" data-flavour="lemon" role="tab" aria-selected="false">
+            Lemon
+          </button>
+          <button type="button" class="flavour-pill" data-flavour="orange" role="tab" aria-selected="false">
+            Orange
+          </button>
+          <button type="button" class="flavour-pill" data-flavour="zobo" role="tab" aria-selected="false">
+            Homemade Zobo
+          </button>
+        </div>
+
+        <div class="flavour-stage" id="flavour-stage" data-reveal>
+          <div class="flavour-stage__media" id="flavour-stage-media">
+            <img
+              src="images/Pomegranate_drink.jpg"
+              alt="Pomegranate Drink bottle"
+              id="flavour-stage-img"
+            />
+          </div>
+
+          <div class="flavour-stage__content">
+            <span class="flavour-badge" id="flavour-badge">35CL FRUIT DRINK</span>
+            <h3 class="flavour-name" id="flavour-name">Pomegranate Drink</h3>
+            <p class="flavour-desc" id="flavour-desc">
+              Rich, ruby-red pomegranate refreshment crafted from fresh ingredients and served chilled.
+            </p>
+
+            <div class="flavour-meta">
+              <div>
+                <small>Bottle Size</small>
+                <strong id="flavour-size">35 cl</strong>
+              </div>
+              <div>
+                <small>Price</small>
+                <strong id="flavour-price">₦1,000</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn--primary" id="flavour-add-btn" data-quick-add="pomegranate-drink">
+              Add Pomegranate Drink — ₦1,000
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Promotional Visual Banner -->
+    <section class="promo-banner" aria-label="Brand statement">
+      <div class="container promo-banner__inner" data-reveal>
+        <p class="promo-banner__script">Freshly made, perfectly enjoyed.</p>
+        <h2 class="promo-banner__title">A LITTLE SWEETNESS GOES A LONG WAY.</h2>
+        <div class="promo-banner__pills">
+          <span>Made Fresh Everyday</span>
+          <span>Purely Natural</span>
+          <span>Energy Boosting</span>
+          <span>Made With Love</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Brand Story -->
+    <section class="section section--cream" id="story">
+      <div class="container story-grid">
+        <div class="story-media" data-reveal>
+          <div class="story-collage">
+            <img
+              src="images/lemon_drink.jpg"
+              alt="Chilled Lemon Fruit Drink bottle by Rukkys Treats"
+              class="story-img story-img--left"
+              loading="lazy"
+            />
+            <img
+              src="images/orange_drink.jpg"
+              alt="Chilled Orange Fruit Drink bottle by Rukkys Treats"
+              class="story-img story-img--right"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="story-copy" data-reveal>
+          <span class="eyebrow">ROOTED IN MALALI, KADUNA</span>
+          <h2 class="section-title">HOMEMADE WITH CARE. SERVED WITH JOY.</h2>
+          <p>
+            Rukkys Treats brings together comforting homemade snacks and vibrant, chilled fruit drinks made fresh in Malali, Kaduna.
+          </p>
+          <p>
+            Whether you’re craving warm glazed puff puff, a bottle of spiced homemade Zobo, or crisp fruit refreshments in pomegranate, mixed berry, lemon, or orange, every batch is prepared with attention to taste, freshness, and hygiene.
+          </p>
+          <div class="story-pillars">
+            <div class="pillar">
+              <strong>Taste. Energy. Goodness.</strong>
+              <span>Balanced flavours made for everyday refreshment.</span>
+            </div>
+            <div class="pillar">
+              <strong>Safe &amp; Hygienic</strong>
+              <span>Carefully bottled and packed fresh for every order.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. How to Order & Inline Order Summary -->
+    <section class="section section--pink" id="how-to-order">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">SIMPLE &amp; DIRECT</span>
+          <h2 class="section-title">HOW TO ORDER</h2>
+          <p class="section-subtitle">
+            Build your order right here on the website and send your summary directly to Rukkys Treats on WhatsApp.
+          </p>
+        </div>
+
+        <div class="steps-grid" data-reveal>
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Browse the Menu</h3>
+            <p>Explore glazed puff puff packs, Zobo sizes, cakes, and 35cl fruit drinks.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Add to Your Order</h3>
+            <p>Pick your items, flavours, and quantities into your live order bag.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Enter Your Details</h3>
+            <p>Add your name, phone number, and Kaduna location or delivery note.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3>Send via WhatsApp</h3>
+            <p>One tap formats your complete order summary cleanly in WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="order-cta-card" data-reveal>
+          <div>
+            <h3>Ready to review your selections?</h3>
+            <p id="inline-order-status-note">
+              Note: Orders are currently paused, so WhatsApp checkout is temporarily disabled while you browse.
+            </p>
+          </div>
+          <button type="button" class="btn btn--primary" id="inline-open-bag-btn">
+            View Order Bag (<span id="inline-bag-count">0</span>)
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo">Rukkys Treats</span>
+        <p class="footer-tagline">Freshness in every bite &amp; sip.</p>
+        <p class="footer-desc">
+          Homemade glazed puff puff, fresh Zobo, and chilled natural fruit drinks crafted with love in Malali, Kaduna.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="#bundles">Sip &amp; Bite Bundles</a></li>
+          <li><a href="#flavours">Drink Flavours</a></li>
+          <li><a href="#story">About Rukkys Treats</a></li>
+          <li><a href="#how-to-order">How to Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Location &amp; Contact</h4>
+        <ul>
+          <li>Malali, Kaduna, Nigeria</li>
+          <li><a href="tel:+2349168148337">0916 814 8337</a></li>
+          <li><a href="tel:+2349163294745">0916 329 4745</a></li>
+          <li><a href="tel:+2347067778008">0706 777 8008</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li>
+            <a href="https://wa.me/2349168148337" target="_blank" rel="noopener noreferrer">
+              WhatsApp: +234 916 814 8337
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com/rukkys.treats" target="_blank" rel="noopener noreferrer">
+              Instagram: @rukkys.treats
+            </a>
+          </li>
+          <li>
+            <a href="https://tiktok.com/@rukkys_treat" target="_blank" rel="noopener noreferrer">
+              TikTok: @rukky's.treat
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> Rukkys Treats. Thank you for supporting a small business!</p>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close product details">
+        &times;
+      </button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Order Bag Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="order-drawer"
+    id="order-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <h2 id="drawer-title">Your Order Bag</h2>
+        <p class="drawer-subtitle">Freshness in every bite &amp; sip</p>
+      </div>
+      <button type="button" class="modal-close" id="close-bag-btn" aria-label="Close order bag">
+        &times;
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- Closed-Orders Notice inside Drawer -->
+      <div class="drawer-pause-notice" id="drawer-pause-notice" role="alert">
+        <strong>Orders Temporarily Paused</strong>
+        <p>
+          Rukkys Treats is currently paused and not accepting active orders. You can still build your wishlist bag below to see your total!
+        </p>
+      </div>
+
+      <div id="bag-items-container" class="bag-items"></div>
+
+      <div class="bag-summary" id="bag-summary" hidden>
+        <div class="bag-summary__row">
+          <span>Items Total</span>
+          <strong id="bag-subtotal">₦0</strong>
+        </div>
+
+        <form id="whatsapp-order-form" class="customer-form" novalidate>
+          <h3>Customer Details</h3>
+          <label class="form-field">
+            <span>Your Name *</span>
+            <input type="text" id="cust-name" name="name" placeholder="e.g. Amina Yusuf" required />
+          </label>
+
+          <label class="form-field">
+            <span>Phone Number *</span>
+            <input type="tel" id="cust-phone" name="phone" placeholder="e.g. 0803 123 4567" required />
+          </label>
+
+          <label class="form-field">
+            <span>Address / Area in Kaduna *</span>
+            <input type="text" id="cust-address" name="address" placeholder="e.g. Malali, Kaduna" required />
+          </label>
+
+          <label class="form-field">
+            <span>Order Note (Optional)</span>
+            <textarea id="cust-note" name="note" rows="2" placeholder="Any preference or note..."></textarea>
+          </label>
+
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn--primary btn--full" id="whatsapp-submit-btn">
+            Send Order via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </aside>
+  <!-- Floating Bottom Order Bar -->
+  <button type="button" class="order-bar" id="order-bar" hidden aria-label="View your order bag">
+    <span class="order-bar__left">
+      <span class="order-bar__badge" id="order-bar-count">0</span>
+      <span>View Order Bag</span>
+    </span>
+    <strong class="order-bar__total" id="order-bar-total">₦0</strong>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
