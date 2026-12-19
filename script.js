@@ -7,7 +7,7 @@
  * Set to `false` while orders are temporarily paused.
  * Change to `true` when Rukkys Treats resumes accepting orders.
  */
-const IS_ORDERS_OPEN = false;
+const IS_ORDERS_OPEN = true;
 
 /**
  * VERIFIED BUSINESS CONTACT DETAILS
